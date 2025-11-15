@@ -1,1 +1,1 @@
-mau pulang
+hai
